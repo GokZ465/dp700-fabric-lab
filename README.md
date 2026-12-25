@@ -1,24 +1,51 @@
-# FabricLab | DP-700 Hands-on Practice
+# FabricLab — Interactive Microsoft Fabric / DP-700 Practice
 
-[Open FabricLab](https://dp700-fabric-lab.sandymirth16.chatgpt.site)
+**Browser-based learning simulator · SQL / KQL / PySpark practice · Adaptive quizzes**
 
-A free, unofficial Microsoft Fabric study site that runs entirely in the browser. Build a pipeline, query sample orders, then test your understanding with adaptive quizzes and timed mock exams.
+[**Try FabricLab**](https://dp700-fabric-lab.sandymirth16.chatgpt.site) · [Microsoft DP-700 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700)
 
-## Practice
+FabricLab is a free, unofficial practice environment for exploring Microsoft Fabric data engineering concepts **without provisioning a paid Fabric workspace**.
 
-- Six guided labs and a drag-and-drop pipeline with sample data
-- SQL, KQL and PySpark editors supporting a limited subset of filtering and grouped sums
-- 520 generated variants across 26 original exercise patterns, plus 82 community questions
-- Three 50-question timed mocks, adaptive 12-question sessions and a readiness dashboard
+## Why I built it
 
-Progress stays in this browser. The simulator needs no Fabric subscription. Practice scores are study indicators and do not predict Microsoft exam results.
+Reading documentation is useful, but practicing data pipelines, querying, and troubleshooting makes technical concepts easier to retain. This project combines guided exercises, browser-based editors, mock assessments, and progress tracking in one interface.
+
+## Features
+
+| Area | What the simulator offers |
+| --- | --- |
+| Guided practice | Six guided labs using sample data |
+| Pipeline builder | Drag-and-drop pipeline exercises |
+| Query editors | SQL, KQL, and PySpark with a **limited, simulated subset** of operations |
+| Questions | 520 generated variants from 26 original patterns, plus 82 community questions |
+| Exams | Three 50-question timed mocks and adaptive 12-question practice |
+| Dashboard | Local readiness indicators and topic-specific feedback |
+
+> **Scope:** This is a learning simulator, not a connection to Microsoft Fabric compute. The editors do not implement full SQL, KQL, or PySpark engines. Mock results are not predictions of actual exam outcomes.
+
+## Technology and architecture
+
+- Static HTML/CSS/JavaScript application in `dist/`
+- Browser-side interaction and sample data
+- Local browser storage for progress
+- No backend, account registration, Fabric subscription, or API keys required
 
 ## Run locally
 
-Open `dist/index.html` in a modern browser or serve the static directory with `python -m http.server 8080 --directory dist`. No build, backend or credentials required.
+```bash
+git clone https://github.com/GokZ465/dp700-fabric-lab.git
+cd dp700-fabric-lab
+python -m http.server 8080 --directory dist
+```
 
-## Credits
+Then open `http://localhost:8080`. Alternatively open `dist/index.html` directly in a modern browser.
 
-The community questions and mock exams come from [kengio's DP-700 study guide](https://github.com/kengio/dp-700-study-guide). See [the included MIT license](dist/LICENSE.txt). Check current objectives against [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700).
+## Content, licensing, and limitations
 
-This independent learning project is unaffiliated with Microsoft.
+Some community-provided questions and mocks are sourced from [kengio's DP-700 study guide](https://github.com/kengio/dp-700-study-guide). See [the bundled license](dist/LICENSE.txt) and distinguish those materials from generated practice variants. Exercise variants are derived from a smaller set of patterns—not hundreds of independently authored scenarios.
+
+The app is an independent educational project and is **not affiliated with or endorsed by Microsoft**. Confirm current exam objectives and policies using official Microsoft Learn documentation.
+
+## Author
+
+[Gokul Eswaran Sabapathy](https://github.com/GokZ465) · [Portfolio](https://gokz-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gokul465/)
