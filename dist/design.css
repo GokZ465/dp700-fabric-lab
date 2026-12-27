@@ -4,3 +4,17 @@ body{color:var(--ink);background:#f8f8fa;font-family:Arial,sans-serif}header>div
 @media(max-width:1050px){header>div{flex-wrap:wrap;justify-content:space-between;padding-top:12px}nav{order:3;flex:0 0 100%;overflow:auto;justify-content:start}nav button{padding:10px 0}.dash{grid-template-columns:1.4fr 1fr}}
 @media(max-width:760px){.splash{padding:28px 22px 135px}.splash svg{width:100%;height:48%;top:auto;bottom:-14%;mask-image:linear-gradient(transparent,black 37%)}.splash p{max-width:100%}.splash h1{font-size:49px}.splash button{padding:12px}.dash,.desk{display:block}.dash .panel{margin:14px 0;padding:20px}.desk aside{display:flex;overflow:auto}.desk aside button{white-space:nowrap;width:auto}.desk article{padding:14px}.big{font-size:42px}.panel{padding:16px}main{padding-top:18px}nav{gap:20px}.item button{max-width:100%}.metrics{gap:8px}.metrics b{font-size:25px}.item{flex-wrap:wrap}.kicker{letter-spacing:0}}
 @media(min-width:761px){.splash svg{mask-image:linear-gradient(90deg,transparent 15%,black 29%)}.splash p{max-width:41%}}
+
+nav{gap:clamp(12px,1.65vw,28px)}
+.exportbar{background:#edeaff;padding:18px 26px;border-radius:18px;margin-top:20px}
+.exportbar b{font-size:20px;letter-spacing:-.6px}
+.skillrow{display:grid;grid-template-columns:1fr 1fr auto;align-items:center;gap:32px}
+.skillrow,.task{border-bottom:1px solid var(--line);padding:18px 0}
+.skillrow .bar{margin:6px 0}.share{border:2px solid #bcb0ff}
+.share textarea{background:#f6f5fc;color:var(--ink);font:16px/1.5 Arial,sans-serif;border:1px solid var(--line)}
+.confidence{margin:20px 0}.confidence button{padding:8px 13px}
+#reason{width:auto;max-width:100%}#issues .grow{min-width:180px;overflow-wrap:anywhere}
+#copyStatus{color:#4938be;margin-top:10px}
+.night h2{margin:10px 0}.night .primary{margin:5px 0}
+@media(max-width:1160px){header>div{flex-wrap:wrap;justify-content:space-between;padding-top:12px}nav{order:3;flex:0 0 100%;justify-content:start;overflow:auto}nav button{padding:10px 0}}
+@media(max-width:700px){.skillrow{grid-template-columns:minmax(0,1fr) auto;gap:8px}.skillrow>div:nth-child(2){grid-row:2;grid-column:1/-1}.exportbar{padding:16px}.exportbar button{padding:10px 12px}nav{gap:18px}.confidence small{flex-basis:100%}}

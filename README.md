@@ -2,7 +2,7 @@
 
 **Browser-based learning simulator · SQL / KQL / PySpark practice · Adaptive quizzes**
 
-[**Try FabricLab**](https://dp700-fabric-lab.sandymirth16.chatgpt.site) · [Microsoft DP-700 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700)
+[**Try FabricLab**](https://dp700-fabric-lab.vercel.app) · [Microsoft DP-700 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/dp-700)
 
 FabricLab is a free, unofficial practice environment for exploring Microsoft Fabric data engineering concepts **without provisioning a paid Fabric workspace**.
 
@@ -22,6 +22,10 @@ Reading documentation is useful, but practicing data pipelines, querying, and tr
 | Dashboard | Local readiness indicators and topic-specific feedback |
 
 > **Scope:** This is a learning simulator, not a connection to Microsoft Fabric compute. The editors do not implement full SQL, KQL, or PySpark engines. Mock results are not predictions of actual exam outcomes.
+
+## Weak spots and coaching
+
+Open **Weak spots** to review ten DP-700 skills, flag questions, rate confidence, and practice mistakes on a 1, 3, 7 and 14 day schedule. Choose **Export report** to copy a coaching prompt with up to ten examples or download TXT or JSON. JSON includes all review items outside active mocks. No report is transmitted automatically. Progress is specific to the browser and website address. Use **Move progress** to import an older browser backup. Prior answers count toward accuracy, while confidence and repeat tracking start with this update.
 
 ## Technology and architecture
 
